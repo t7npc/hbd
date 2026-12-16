@@ -6,243 +6,252 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Birthday Hima ❤️</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Dancing+Script:wght@600;700&display=swap');
-
-:root {
-  --pink: #ff6fae;
-  --light: #ffe4ef;
-  --dark: #a83268;
-  --white: #fffafd;
-}
-
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
-  background: var(--white);
-  color: #66334d;
-  overflow-x: hidden;
+    background: #fff0f5;
+    color: #8e4567;
+    overflow-x: hidden;
 }
 
 section {
-  padding: 85px 20px;
-  text-align: center;
+    min-height: 100vh;
+    padding: 80px 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
 }
 
-.hero {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  background: linear-gradient(135deg,#ffe3ef,#fff8fb,#ffc5dd);
-  position: relative;
-  overflow: hidden;
+h1, h2 {
+    color: #e34f91;
 }
 
-.hero h1 {
-  font-size: clamp(2.5rem, 8vw, 5.5rem);
-  color: #e94d91;
-  animation: fadeIn 2s ease;
+h1 {
+    font-size: clamp(2.3rem, 6vw, 4.5rem);
 }
 
-.hero h2 {
-  font-family: 'Dancing Script', cursive;
-  font-size: clamp(3rem, 10vw, 6rem);
-  color: #ad3970;
-  animation: float 3s infinite ease-in-out;
+h2 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 15px;
 }
 
-.hero p {
-  margin-top: 15px;
-  letter-spacing: 3px;
-  color: #a34c76;
+p {
+    line-height: 1.8;
 }
 
-.heart {
-  font-size: 55px;
-  animation: heartbeat 1.3s infinite;
-  margin-bottom: 15px;
+button {
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ff75ae, #e34f91);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 20px #e34f9140;
+    transition: .3s;
 }
 
-.btn {
-  margin-top: 30px;
-  padding: 14px 32px;
-  border: none;
-  border-radius: 40px;
-  background: linear-gradient(45deg,#ff65a3,#ff9fc7);
-  color: white;
-  font-size: 16px;
-  font-weight: 600;
-  cursor: pointer;
-  box-shadow: 0 8px 25px #ff80b655;
-  transition: .3s;
+button:hover {
+    transform: scale(1.06);
 }
 
-.btn:hover {
-  transform: scale(1.08);
-  box-shadow: 0 10px 30px #ff65a399;
+.small-text {
+    color: #a77b90;
+    margin-top: 12px;
 }
 
-h2.title {
-  color: #e94d91;
-  font-size: clamp(2rem,5vw,3rem);
-  margin-bottom: 20px;
+/* WELCOME */
+
+#welcome {
+    background: linear-gradient(135deg, #fff0f5, #ffe0ed);
 }
 
-.subtitle {
-  color: #a36b83;
-  margin-bottom: 35px;
+#welcome h1 {
+    animation: fadeUp 1.5s ease;
 }
 
-.letter {
-  max-width: 750px;
-  margin: auto;
-  background: white;
-  padding: 40px 30px;
-  border-radius: 25px;
-  box-shadow: 0 10px 40px #e77baa22;
-  border: 1px solid #ffe0ed;
-  line-height: 2;
-  animation: fadeIn 2s ease;
+#welcome p {
+    font-size: 18px;
+    margin: 20px 0 30px;
 }
 
-.letter h3 {
-  color: #e94d91;
-  font-family: 'Dancing Script', cursive;
-  font-size: 35px;
-  margin-bottom: 15px;
+/* LETTER */
+
+#letter {
+    background: #fff8fb;
 }
 
-.memories {
-  background: #fff0f6;
+.letter-box {
+    max-width: 750px;
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px #e34f9120;
+    text-align: left;
+}
+
+.letter-box p {
+    margin-bottom: 15px;
+}
+
+/* MEMORIES */
+
+#memories {
+    background: #fff0f5;
 }
 
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 20px;
-  max-width: 950px;
-  margin: auto;
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 35px;
 }
 
-.photo {
-  background: white;
-  padding: 12px;
-  border-radius: 18px;
-  box-shadow: 0 5px 20px #d85c8c22;
-  transition: .4s;
+.photo-card {
+    background: white;
+    padding: 12px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #e34f9118;
+    transition: .3s;
 }
 
-.photo:hover {
-  transform: translateY(-8px) rotate(1deg);
+.photo-card:hover {
+    transform: translateY(-8px);
 }
 
-.photo img {
-  width: 100%;
-  height: 230px;
-  object-fit: cover;
-  border-radius: 12px;
+.photo-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
 }
 
-.photo p {
-  padding: 12px 0 3px;
-  color: #c34b83;
+.photo-card p {
+    padding: 15px 0 3px;
+    color: #b84c7c;
+    font-weight: 500;
 }
 
-.surprise {
-  background: linear-gradient(135deg,#fff5f9,#ffe0ed);
+/* SURPRISE */
+
+#surprise {
+    background: linear-gradient(135deg, #ffe0ed, #fff0f5);
 }
 
-#secret {
-  display: none;
-  max-width: 650px;
-  margin: 35px auto 0;
-  padding: 30px;
-  border-radius: 25px;
-  background: white;
-  box-shadow: 0 10px 40px #e77baa33;
-  animation: fadeIn 1s ease;
+#surprise h2 {
+    margin-bottom: 30px;
 }
 
-#secret h3 {
-  color: #e94d91;
-  font-family: 'Dancing Script',cursive;
-  font-size: 38px;
-  margin-bottom: 15px;
+#surprise-message {
+    display: none;
+    margin-top: 30px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #e34f91;
+    animation: fadeUp 1s ease;
 }
 
-#secret p {
-  line-height: 2;
+/* FINAL */
+
+#final {
+    background: #fff8fb;
 }
 
-.final {
-  background: linear-gradient(135deg,#ffb8d5,#ffe5ef);
-  color: #9b3866;
-}
-
-.final h2 {
-  font-family: 'Dancing Script',cursive;
-  font-size: clamp(3rem,8vw,5rem);
-  margin-bottom: 15px;
+#final h1 {
+    margin-bottom: 20px;
 }
 
 .signature {
-  margin-top: 40px;
-  font-size: 19px;
-  font-weight: 600;
+    margin-top: 35px;
+    color: #e34f91;
+    font-size: 22px;
+    font-weight: 700;
 }
+
+/* FOOTER */
 
 footer {
-  background: #e94d91;
-  color: white;
-  padding: 18px;
-  text-align: center;
-  font-size: 13px;
+    background: #ffe0ed;
+    color: #a34e76;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
 }
 
-.floating {
-  position: fixed;
-  bottom: -30px;
-  font-size: 23px;
-  pointer-events: none;
-  z-index: 10;
-  animation: rise 6s linear forwards;
+/* HEART ANIMATION */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff5b9e;
+    font-size: 24px;
+    pointer-events: none;
+    z-index: 10;
+    animation: floatUp 4s linear forwards;
 }
 
-@keyframes fadeIn {
-  from {opacity:0;transform:translateY(25px)}
-  to {opacity:1;transform:translateY(0)}
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
 }
 
-@keyframes float {
-  0%,100% {transform:translateY(0)}
-  50% {transform:translateY(-12px)}
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
-@keyframes heartbeat {
-  0%,100% {transform:scale(1)}
-  50% {transform:scale(1.2)}
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
-@keyframes rise {
-  to {transform:translateY(-110vh) rotate(360deg);opacity:0}
-}
+@media(max-width: 500px) {
+    section {
+        padding: 65px 5%;
+    }
 
-@media(max-width:600px) {
-  section {padding:65px 17px}
-  .letter {padding:28px 20px}
-  .gallery {grid-template-columns:1fr 1fr;gap:12px}
-  .photo img {height:160px}
+    .gallery {
+        grid-template-columns: 1fr;
+        max-width: 300px;
+    }
+
+    .photo-card img {
+        height: 260px;
+    }
+
+    .letter-box {
+        padding: 25px;
+    }
 }
 </style>
 </head>
@@ -251,150 +260,171 @@ footer {
 
 <!-- SECTION 1: WELCOME -->
 
-<section class="hero">
-  <div class="heart">💗</div>
-  <h1>HAPPY BIRTHDAY</h1>
-  <h2>Hima!</h2>
-  <p>17 • 12 • 2026</p>
-  <p>A Special Day For Someone Special ✨</p>
-  <button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
-    Open Your Surprise 💌
-  </button>
+<section id="welcome">
+    <h1>Happy Birthday Hima! 🎂</h1>
+
+    <p>
+        Today is all about you! 💗<br>
+        A little surprise made with love.
+    </p>
+
+    <a href="#letter">
+        <button>Open Your Surprise 💌</button>
+    </a>
+
+    <p class="small-text">17 • 12 • 2026</p>
 </section>
+
 
 <!-- SECTION 2: BIRTHDAY LETTER -->
 
 <section id="letter">
-  <h2 class="title">A Little Birthday Letter 💌</h2>
-  <p class="subtitle">A small message from the heart</p>
+    <h2>A Little Letter For You 💌</h2>
 
-  <div class="letter">
-    <h3>Dear Hima, ❤️</h3>
-    <p>
-      Wishing you a very Happy Birthday!
-      May your special day be filled with happiness,
-      endless smiles and beautiful memories.
-      <br><br>
-      May every new day bring you new opportunities,
-      wonderful moments and countless reasons to smile.
-      <br><br>
-      Keep shining, keep smiling and always be happy!
-      You deserve all the wonderful things life has to offer.
-      <br><br>
-      Have an amazing birthday! 🎂
+    <div class="letter-box">
+        <p>Dear Hima, ❤️</p>
+
+        <p>
+            Wishing you a very Happy Birthday!
+            May your special day be filled with happiness,
+            beautiful moments and unforgettable memories.
+        </p>
+
+        <p>
+            Keep smiling, keep shining and never stop
+            believing in yourself.
+        </p>
+
+        <p>
+            I hope this new year of your life brings you
+            lots of happiness, success and wonderful surprises.
+        </p>
+
+        <p>
+            You deserve all the beautiful things in life.
+            Have an amazing birthday! 🌸
+        </p>
+
+        <p>
+            With lots of wishes,<br>
+            <b>Naruto ❤️</b>
+        </p>
+    </div>
+</section>
+
+
+<!-- SECTION 3: PHOTO MEMORIES -->
+
+<section id="memories">
+    <h2>Beautiful Memories 📸</h2>
+
+    <p class="small-text">
+        Some special moments to remember
     </p>
-    <br>
-    <h3>Stay Happy Always! 💗</h3>
-  </div>
+
+    <div class="gallery">
+
+        <div class="photo-card">
+            <img src="images/photo1.jpg" alt="Hima memory 1">
+            <p>Beautiful Moments ❤️</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo2.jpg" alt="Hima memory 2">
+            <p>Sweet Memories 🌸</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo3.jpg" alt="Hima memory 3">
+            <p>Keep Smiling ✨</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo4.jpg" alt="Hima memory 4">
+            <p>Forever Special 🦋</p>
+        </div>
+
+    </div>
 </section>
 
-<!-- SECTION 3: MEMORIES -->
-
-<section class="memories">
-  <h2 class="title">Beautiful Memories 📸</h2>
-  <p class="subtitle">Some special moments to remember</p>
-
-  <div class="gallery">
-    <div class="photo">
-      <img src="https://placehold.co/500x400/ffd6e8/bb4779?text=Your+Photo+1" alt="Memory 1">
-      <p>Beautiful Moments 💗</p>
-    </div>
-
-    <div class="photo">
-      <img src="https://placehold.co/500x400/ffe5ef/bb4779?text=Your+Photo+2" alt="Memory 2">
-      <p>Sweet Memories 🌸</p>
-    </div>
-
-    <div class="photo">
-      <img src="https://placehold.co/500x400/ffd6e8/bb4779?text=Your+Photo+3" alt="Memory 3">
-      <p>Keep Smiling ✨</p>
-    </div>
-
-    <div class="photo">
-      <img src="https://placehold.co/500x400/ffe5ef/bb4779?text=Your+Photo+4" alt="Memory 4">
-      <p>Forever Special 🦋</p>
-    </div>
-  </div>
-</section>
 
 <!-- SECTION 4: SURPRISE -->
 
-<section class="surprise">
-  <h2 class="title">One Last Surprise! 🎁</h2>
-  <p class="subtitle">There's something waiting for you...</p>
+<section id="surprise">
+    <h2>💕 One Last Surprise! 🎁</h2>
 
-  <div style="font-size:65px">🎀</div>
+    <button onclick="showSurprise()">
+        Click For Surprise 💗
+    </button>
 
-  <button class="btn" onclick="showSurprise()">
-    Click For Surprise 💖
-  </button>
+    <div id="surprise-message">
+        Happy Birthday Hima! 🎂💖
+        <br>
+        Keep Smiling Always! 🌸
+    </div>
+</section>
 
-  <div id="secret">
-    <h3>Surprise Hima! 🎉</h3>
+
+<!-- SECTION 5: FINAL MESSAGE -->
+
+<section id="final">
+    <h1>Stay Happy Always! 💗</h1>
+
     <p>
-      Today is all about YOU!
-      <br>
-      May your life always be filled with
-      love, laughter, happiness and success.
-      <br><br>
-      Never stop being the wonderful person you are!
-      <br><br>
-      Sending you lots of birthday wishes! 💕
+        May your life always be filled with
+        happiness, love and beautiful memories.
     </p>
-    <div style="font-size:40px;margin-top:15px">🎂💗🦋</div>
-  </div>
+
+    <p class="signature">
+        Made With ❤️ By Naruto
+    </p>
 </section>
 
-<!-- SECTION 5: FINAL WISH -->
-
-<section class="final">
-  <div style="font-size:65px">🎂</div>
-  <h2>Happy Birthday Hima!</h2>
-  <p>May your dreams come true and your smile never fade.</p>
-  <p style="margin-top:15px">Stay Blessed • Stay Happy • Keep Shining ✨</p>
-
-  <div class="signature">
-    With Best Wishes ❤️
-    <br>
-    BY - NARUTO
-  </div>
-</section>
 
 <footer>
-  Made With ❤️ For Hima | 17.12.2026
+    Made With ❤️ For Hima | 17.12.2026
+    <br>
+    By Naruto ❤️
 </footer>
+
 
 <script>
 
-// Floating hearts animation
-
-function createHeart() {
-  const heart = document.createElement("div");
-  heart.className = "floating";
-  heart.innerHTML = ["💗","💕","💖","🌸","✨"][Math.floor(Math.random()*5)];
-
-  heart.style.left = Math.random()*100 + "vw";
-  heart.style.animationDuration = (4+Math.random()*4) + "s";
-
-  document.body.appendChild(heart);
-
-  setTimeout(() => heart.remove(),8000);
-}
-
-setInterval(createHeart,700);
-
-// Surprise animation
+// SURPRISE BUTTON
 
 function showSurprise() {
-  const secret = document.getElementById("secret");
+    document.getElementById("surprise-message").style.display = "block";
 
-  secret.style.display = "block";
-  secret.scrollIntoView({behavior:"smooth",block:"center"});
-
-  for(let i=0;i<40;i++) {
-    setTimeout(createHeart,i*80);
-  }
+    for (let i = 0; i < 35; i++) {
+        setTimeout(createHeart, i * 100);
+    }
 }
+
+// FLOATING HEARTS
+
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+    heart.innerHTML = ["❤️", "💕", "💗", "💖", "💝"][
+        Math.floor(Math.random() * 5)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+// BACKGROUND HEARTS
+
+setInterval(() => {
+    createHeart();
+}, 1500);
 
 </script>
 
